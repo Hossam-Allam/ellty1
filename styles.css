@@ -28,7 +28,7 @@ body{
 
 .pages {
     height: 180px;
-    overflow: hidden;
+    overflow-y: auto;
     scrollbar-width: none;    
     -ms-overflow-style: none;
 }
