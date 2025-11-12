@@ -7,7 +7,51 @@
     <title>ellty modal</title>
 </head>
 <body>
-    
+    <h1>Hello</h1>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="dialog-title">
+    <div class="modal-body">
+      <ul class="list" aria-describedby="dialog-helper">
+        <li class="row">
+          <label for="allPages" class="label">All pages</label>
+          <input type="checkbox" id="allPages" class="checkbox" aria-controls="page1 page2 page3 page4">
+        </li>
+
+        <li class="row">
+          <label for="page1" class="label">Page 1</label>
+          <input type="checkbox" id="page1" class="checkbox">
+        </li>
+
+        <li class="row">
+          <label for="page2" class="label">Page 2</label>
+          <input type="checkbox" id="page2" class="checkbox" checked>
+        </li>
+
+        <li class="row">
+          <label for="page3" class="label">Page 3</label>
+          <input type="checkbox" id="page3" class="checkbox" checked>
+        </li>
+
+        <li class="row">
+          <label for="page4" class="label">Page 4</label>
+          <input type="checkbox" id="page4" class="checkbox" checked>
+        </li>
+        
+        <li class="row">
+          <label for="page4" class="label">Page 5</label>
+          <input type="checkbox" id="page4" class="checkbox" checked>
+        </li>
+
+        <li class="row">
+          <label for="page4" class="label">Page 6</label>
+          <input type="checkbox" id="page4" class="checkbox" checked>
+        </li>
+      </ul>
+
+      <hr class="divider" aria-hidden="true">
+
+      <button id="doneBtn" class="btn" type="button">Done</button>
+    </div>
+
     <script src="script.js" defer></script>
 </body>
 </html>
