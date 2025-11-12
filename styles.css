@@ -50,6 +50,17 @@ body{
     height: 20px;
     width: 20px;
     border-radius: 6px;
+    cursor: pointer;
+}
+
+.checkbox:checked {
+  accent-color: #2F80ED;     
+  border-color: #2F80ED;   
+}
+
+
+.checkbox:checked:hover {
+    accent-color: #4fa4f4;
 }
 
 li{
